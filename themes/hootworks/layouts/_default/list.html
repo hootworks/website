@@ -7,6 +7,5 @@
         {{ partial "sub-nav.html" . }}
     {{ end }}
 
-    {{ .Store.Set "pages" (where (where .Site.Pages "Section" "news") ".IsPage" true) }}
     {{ partial "news.html" . }}
 {{ end }}

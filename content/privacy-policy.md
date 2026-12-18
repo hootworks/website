@@ -1,6 +1,7 @@
 ---
 title: "Privacy Policy"
 layout: "default"
+description: "How Hoot Works collects, uses and protects personal information on this website."
 ---
 *Last Modification: 9 March 2020*
 

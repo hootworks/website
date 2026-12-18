@@ -10,7 +10,7 @@
             {{ if .Params.tags }}
                 <div class="col-auto col-lg-3 text-right content-tags">
                     {{ range sort (.Params.tags) }}
-                    <a class="badge tag p-category" href="{{ "/tags/" | relLangURL }}{{ . | urlize }}">{{ upper . }}</a>
+                    <a class="badge tag p-category" href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/">{{ upper . }}</a>
                     {{ end }}
                 </div>
             {{ end }}
