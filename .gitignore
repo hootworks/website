@@ -1,6 +1,7 @@
 public
 /website.iml
 /resources
-/.claude
+/.claude/*
+!/.claude/CLAUDE.md
 /.playwright-mcp
 
