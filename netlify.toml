@@ -13,3 +13,8 @@
   for = "/assets/css/giscus.css"
     [headers.values]
     Access-Control-Allow-Origin = "https://giscus.app"
+
+[[headers]]
+  for = "/linkedin.html"
+    [headers.values]
+    X-Robots-Tag = "noindex"

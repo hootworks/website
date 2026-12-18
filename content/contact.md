@@ -1,4 +1,4 @@
 ---
-title: "Contact Form"
+title: "Contact"
 type: "contact"
 ---
